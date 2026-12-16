@@ -1,1 +1,0 @@
-.loading{pointer-events:none;justify-content:center;align-items:center;gap:10px;display:flex}.loading__full{z-index:10000;background:var(--amr-color-body-bg);color:var(--amr-color-body-fg);opacity:.95;position:fixed;top:0;bottom:0;left:0;right:0}.loading__def{margin:100px 0}
