@@ -1,6 +1,0 @@
-User-agent: *
-Disallow: /clips
-Disallow: /mushaf/indopak-medinah
-Disallow: /mushaf/medinah
-Disallow: /mushaf/medinah3
-Disallow: /mushaf/tajweed
